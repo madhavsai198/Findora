@@ -12,9 +12,12 @@ ai-service/.pytest_cache/
 *.pyc
 
 # Build & TS cache artifacts
+.next/
+out/
 dist/
 client/dist/
 *.tsbuildinfo
+next-env.d.ts
 
 # Local legacy DB data & private fallback uploads
 server/.mongodb-data/
