@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+ai-service/.pytest_cache/
+*.pyc
+
+# Build & TS cache artifacts
+dist/
+client/dist/
+*.tsbuildinfo
+
+# Local legacy DB data & private fallback uploads
+server/.mongodb-data/
+server/storage/
+
+# Environment & secrets
+.env
+**/.env
+.env.local
+.env.*.local
+.env.production
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
